@@ -249,9 +249,6 @@ footer{border-top:var(--bw-rule) solid var(--rule-strong);margin-top:56px;paddin
   align-items:center;gap:16px;flex-wrap:wrap;}
 .foot__stamp{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;
   text-transform:uppercase;color:var(--fg-2);}
-.foot__stamp b{color:var(--accent);}
-.foot__cap{font-size:13px;color:var(--fg-2);}
-.foot__rule{margin:14px 0;border-top:1px solid var(--rule);}
 .bar__home{display:inline-flex;align-items:center;gap:12px;color:var(--fg);}
 .bar__home:hover{text-decoration:none;}
 .bar__home:hover .bar__word{text-decoration:underline;text-underline-offset:3px;}
@@ -496,11 +493,7 @@ ${COMMANDS_HTML}
 
 <footer>
   <div class="foot__row">
-    <span class="foot__stamp"><b>PANOPTICON</b></span>
-  </div>
-  <div class="foot__rule"></div>
-  <div class="foot__row">
-    <span class="foot__cap">Panopticon is for the people. The people are not for Panopticon.</span>
+    <span class="foot__stamp">For the people</span>
   </div>
 </footer>
 
