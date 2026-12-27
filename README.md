@@ -253,6 +253,10 @@ listening on every interface.
 The Host header is what the server validates, so `PUBLIC_ORIGIN` and
 `ALLOWED_HOSTS` must name every address clients actually use.
 
+On the Pi both name `lodge.nocitponap.com` only (since 2026-12-27, when the
+Tailscale Funnel address was retired): the server sits behind the lodge's
+Cloudflare login and has no public address of its own.
+
 ```bash
 npm run dev               # node --watch
 ```
