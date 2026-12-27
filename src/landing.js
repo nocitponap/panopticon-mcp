@@ -316,7 +316,7 @@ export function landingPage(req, { wrongMethod = false } = {}) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Panopticon MCP</title>
-<meta name="description" content="Connect Claude to a complete archive of a design and creative community. Every public post since 2001, refreshed every five minutes. One address, no install, no account.">
+<meta name="description" content="Connect Claude to a complete archive of a design and creative community. Every public post from 2001 to December 2026. Private: one address, behind the lodge's sign-in.">
 <link rel="icon" href="${FAVICON}" type="image/svg+xml">
 <style>${STYLE}</style>
 </head>
@@ -331,7 +331,7 @@ export function landingPage(req, { wrongMethod = false } = {}) {
 </header>
 
 <div class="stamps">
-  <span>NO ACCOUNT · NOTHING STORED ABOUT YOU</span>
+  <span>PRIVATE · BEHIND THE LODGE'S SIGN-IN</span>
 </div>
 
 <main class="wrap">
@@ -345,9 +345,9 @@ ${wrongMethod ? `  <div class="notice">
     <span class="label">Observation feed / 001</span>
     <h1>Panopticon<br><b>MCP</b></h1>
     <p class="hero__tag">The archive, inside your assistant.</p>
-    <p class="hero__lede">Every public post from a design and creative community since 2001,
-      refreshed every five minutes. You do not install anything and you do not need to be a
-      programmer. You paste one address into your assistant's settings.</p>
+    <p class="hero__lede">Every public post from a design and creative community, from 2001 until
+      the scraping stopped on 10 December 2026. It is no longer refreshed. You do not install
+      anything: you paste one address into your assistant's settings and sign in to the lodge.</p>
     <p class="hero__lede">An assistant can already read the live site by browsing it, but it sees
       only what a web page shows: the latest few pages, no reliable dates, nothing it can count.
       Connected to this, it reads the archive directly: who has been most active this week, how a
@@ -363,8 +363,8 @@ ${wrongMethod ? `  <div class="notice">
         <div class="fig__k">Threads</div>
       </div>
       <div class="fig">
-        <div class="fig__v">5<span class="fig__u">min</span></div>
-        <div class="fig__k">Refresh interval</div>
+        <div class="fig__v">2001</div>
+        <div class="fig__k">First post</div>
       </div>
     </div>
   </section>
@@ -380,7 +380,7 @@ ${wrongMethod ? `  <div class="notice">
       <span class="addr__v" id="u">${url}</span>
       <div class="addr__act">
         <button class="btn" id="copy" type="button">Copy address <span aria-hidden="true">→</span></button>
-        <span class="caption">No login. The archive is public and read-only.</span>
+        <span class="caption">Asks for the lodge's sign-in. Read-only.</span>
       </div>
     </div>
   </section>
@@ -404,7 +404,7 @@ ${wrongMethod ? `  <div class="notice">
       </div>
       <div class="step">
         <span class="step__n">03</span>
-        <div class="step__b">Paste the address above and click <b>Add</b>. There is no login step.</div>
+        <div class="step__b">Paste the address above and click <b>Add</b>, then sign in to the lodge when asked.</div>
       </div>
       <div class="step">
         <span class="step__n">04</span>
